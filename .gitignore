@@ -1,8 +1,6 @@
-# Entorno virtual de Python
+
 .venv/
 
-# Archivos temporales de Python
 __pycache__/
 
-# Archivos compilados
 *.pyc
